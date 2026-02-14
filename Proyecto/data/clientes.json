@@ -1,0 +1,194 @@
+[
+    {
+        "id": 666,
+        "nombre": "knn",
+        "email": "knn@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 2,
+        "nombre": "Flaca",
+        "email": "mami@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 3,
+        "nombre": "Don Papi",
+        "email": "plucero@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "knn Corp."
+    },
+    {
+        "id": 1,
+        "nombre": "Goran Bregovic",
+        "email": "bregoran@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "knn Inc."
+    },
+    {
+        "id": 101,
+        "nombre": "Juanito Bug",
+        "email": "juanito.bug@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 102,
+        "nombre": "Panchito Stack",
+        "email": "panchito.stack@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 103,
+        "nombre": "Lupita Null",
+        "email": "lupita.null@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 104,
+        "nombre": "Carlitos Byte",
+        "email": "carlitos.byte@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 105,
+        "nombre": "Zancudo mascota del profe",
+        "email": "tuzancuditobienbeyakho@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 106,
+        "nombre": "Pepito Loop",
+        "email": "pepito.loop@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 201,
+        "nombre": "Sonor Cache",
+        "email": "sonoro.cache@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 202,
+        "nombre": "La Reina Query",
+        "email": "reina.query@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 203,
+        "nombre": "Don Commit",
+        "email": "don.commit@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 204,
+        "nombre": "Miss Pythonia",
+        "email": "miss.pythonia@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 205,
+        "nombre": "Lord Backend",
+        "email": "lord.backend@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 206,
+        "nombre": "Lady Frontend",
+        "email": "lady.frontend@knn.com",
+        "activo": true,
+        "tipo": "ClientePremium",
+        "descuento": 0.0
+    },
+    {
+        "id": 301,
+        "nombre": "Lola Mentor",
+        "email": "contacto.mentor@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Corp"
+    },
+    {
+        "id": 302,
+        "nombre": "Susa Nita",
+        "email": "susanita@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Holdings"
+    },
+    {
+        "id": 303,
+        "nombre": "Doroteo",
+        "email": "dorodoro@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Tech Inc"
+    },
+    {
+        "id": 304,
+        "nombre": "The Him",
+        "email": "overlords@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Global Corp"
+    },
+    {
+        "id": 305,
+        "nombre": "Popin",
+        "email": "solutions@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Solutions Ltd"
+    },
+    {
+        "id": 306,
+        "nombre": "Bartolo",
+        "email": "imperio@knn.com",
+        "activo": true,
+        "tipo": "ClienteCorporativo",
+        "empresa": "KNN Digital Empire"
+    },
+    {
+        "id": 201,
+        "nombre": "Pepe",
+        "email": "pepe@knn.com",
+        "activo": true,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    },
+    {
+        "id": 79,
+        "nombre": "Fernanda Guzman",
+        "email": "fernandaguzman@gmail.com",
+        "activo": 300,
+        "tipo": "ClienteRegular",
+        "puntos": 0
+    }
+]

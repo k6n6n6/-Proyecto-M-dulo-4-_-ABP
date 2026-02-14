@@ -1,0 +1,54 @@
+2026-02-02 18:12:44,103 - INFO - SISTEMA_INICIADO
+2026-02-02 18:13:02,554 - INFO - CLIENTE_AGREGADO | id=10 | email=juanito.bug@knn.com
+2026-02-02 18:13:19,882 - INFO - CLIENTE_AGREGADO | id=11 | email=panchito.stack@knn.com
+2026-02-02 18:14:05,331 - ERROR - Cliente duplicado | id=10
+2026-02-02 18:14:42,917 - ERROR - Email inválido detectado | email=sin-arroba.knn.com
+2026-02-03 21:05:11,227 - INFO - CLIENTE_AGREGADO | id=20 | email=senor.cache@knn.com
+2026-02-03 21:06:40,512 - INFO - CLIENTE_AGREGADO | id=21 | email=reina.query@knn.com
+2026-02-03 21:07:01,998 - INFO - Cliente 11 eliminado correctamente
+2026-02-03 21:08:22,447 - ERROR - Error cargando cliente. Campo faltante: 'empresa'
+2026-02-04 23:32:18,776 - INFO - SISTEMA_INICIADO
+2026-02-04 23:33:02,014 - INFO - CLIENTE_AGREGADO | id=30 | email=contacto.suprema@knn.com
+2026-02-04 23:33:45,664 - ERROR - Error inesperado al cargar cliente: JSONDecodeError
+2026-02-05 19:17:55,341 - INFO - CLIENTE_AGREGADO | id=31 | email=intergalactico@knn.com
+2026-02-05 19:18:12,909 - INFO - CLIENTE_AGREGADO | id=32 | email=dominators@knn.com
+2026-02-05 19:19:02,101 - WARNING - Intento de eliminar cliente inexistente | id=999
+2026-02-06 22:44:33,580 - INFO - SISTEMA_INICIADO
+2026-02-06 22:45:11,347 - INFO - CLIENTE_AGREGADO | id=40 | email=lupita.null@knn.com
+2026-02-06 22:46:00,932 - INFO - CLIENTE_AGREGADO | id=41 | email=pepito.loop@knn.com
+2026-02-06 22:47:28,411 - ERROR - ClienteCorporativo.__init__() missing required argument: 'empresa'
+2026-02-07 16:10:14,228 - INFO - REFACTOR_CLIENTE_CORPORATIVO_APLICADO
+2026-02-07 16:12:09,554 - INFO - CLIENTE_AGREGADO | id=50 | email=overlords@knn.com
+2026-02-07 16:12:44,003 - INFO - CLIENTE_AGREGADO | id=51 | email=solutions@knn.com
+2026-02-08 20:33:27,881 - INFO - SISTEMA_INICIADO
+2026-02-08 20:34:02,742 - ERROR - Error cargando cliente. Campo faltante: 'empresa'
+2026-02-08 20:34:45,337 - INFO - MIGRACION_MANUAL_EMPRESA_COMPLETADA
+2026-02-09 23:55:10,110 - INFO - CLIENTE_AGREGADO | id=60 | email=imperio@knn.com
+2026-02-09 23:56:22,441 - INFO - Cliente 41 eliminado correctamente
+2026-02-10 21:22:13,774 - INFO - SISTEMA_INICIADO
+2026-02-10 21:23:09,231 - INFO - CLIENTE_AGREGADO | id=70 | email=miss.pythonia@knn.com
+2026-02-10 21:24:41,882 - ERROR - Cliente duplicado | id=70
+2026-02-11 22:10:33,102 - INFO - PRUEBA_CARGA_CLIENTES_INICIADA
+2026-02-11 22:12:55,340 - INFO - PRUEBA_CARGA_CLIENTES_FINALIZADA | total_clientes=18
+2026-02-12 23:41:19,887 - INFO - SISTEMA_INICIADO
+2026-02-12 23:42:02,111 - INFO - CLIENTE_AGREGADO | id=80 | email=lord.backend@knn.com
+2026-02-12 23:43:28,554 - ERROR - Error inesperado al cargar cliente: Expecting value: line 1 column 1 (char 0)
+2026-02-13 18:05:44,991 - INFO - JSON_REPARADO_AUTOMATICAMENTE
+2026-02-13 18:06:30,332 - INFO - CLIENTE_AGREGADO | id=90 | email=lady.frontend@knn.com
+2026-02-14 00:12:11,661 - INFO - SISTEMA_INICIADO
+2026-02-14 00:13:07,004 - INFO - VALIDACION_MODELO_COMPLETADA
+2026-02-14 00:14:52,993 - INFO - CLIENTES_CARGADOS_CORRECTAMENTE | total=24
+2026-02-14 01:47:21,498 - INFO - CLIENTE_AGREGADO | id=666 | email=knn@knn.com
+2026-02-14 01:47:50,786 - INFO - CLIENTE_AGREGADO | id=2 | email=mami@knn.com
+2026-02-14 01:48:28,669 - INFO - CLIENTE_AGREGADO | id=3 | email=plucero@knn.com
+2026-02-14 01:48:53,900 - INFO - CLIENTE_AGREGADO | id=32145 | email=12332534@knn.com
+2026-02-14 01:49:40,424 - INFO - CLIENTE_AGREGADO | id=1 | email=bregoran@knn.com
+2026-02-14 01:50:01,609 - INFO - Cliente 32145 eliminado correctamente
+2026-02-14 01:51:30,516 - ERROR - Error inesperado al cargar cliente: ClienteCorporativo.__init__() takes 5 positional arguments but 6 were given
+2026-02-14 01:51:30,516 - ERROR - Error inesperado al cargar cliente: ClienteCorporativo.__init__() takes 5 positional arguments but 6 were given
+2026-02-14 05:35:41,624 - INFO - CLIENTE_EDITADO | id=105
+2026-02-14 14:11:04,060 - INFO - CLIENTE_AGREGADO | id=79 | email=fernandag@gmail.com
+2026-02-14 14:13:34,778 - INFO - CLIENTE_EDITADO | id=79
+2026-02-14 14:20:08,312 - INFO - CLIENTE_AGREGADO | id=78 | email=jrperez123@hotmail.com
+2026-02-14 14:20:43,160 - INFO - Cliente 78 eliminado correctamente
+2026-02-14 14:21:38,567 - INFO - Cliente 78 eliminado correctamente

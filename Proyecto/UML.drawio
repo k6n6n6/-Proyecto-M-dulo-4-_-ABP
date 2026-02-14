@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e">
+    <diagram name="UML" id="0">
+        <mxGraphModel dx="1083" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="&lt;b&gt;Cliente&lt;/b&gt;&#xa;-----------------------&#xa;- id : int&#xa;- _nombre : str&#xa;- _email : str&#xa;- _activo : bool&#xa;-----------------------&#xa;+ __init__()&#xa;+ _validar()&#xa;+ to_dict() : dict&#xa;+ __str__() : str&#xa;+ __eq__()&#xa;+ __hash__()" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="80" width="260" height="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="&lt;b&gt;ClienteRegular&lt;/b&gt;&#xa;-----------------------&#xa;- _puntos : int&#xa;-----------------------&#xa;+ __init__()&#xa;+ __str__()" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="150" y="350" width="220" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="&lt;b&gt;ClientePremium&lt;/b&gt;&#xa;-----------------------&#xa;- _descuento : float&#xa;-----------------------&#xa;+ __init__()&#xa;+ __str__()" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="350" width="220" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="&lt;b&gt;ClienteCorporativo&lt;/b&gt;&#xa;-----------------------&#xa;- _empresa : str&#xa;-----------------------&#xa;+ __init__()&#xa;+ __str__()" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="710" y="350" width="220" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="&lt;b&gt;GestorClientes&lt;/b&gt;&#xa;-----------------------&#xa;- clientes : list&#xa;-----------------------&#xa;+ __init__()&#xa;+ agregar_cliente()&#xa;+ eliminar_cliente()&#xa;+ editar_cliente()&#xa;+ listar_clientes()&#xa;+ _cargar()" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="80" width="260" height="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="&lt;b&gt;EmailInvalidoError&lt;/b&gt;&#xa;-----------------------&#xa;(Exception)" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="80" width="220" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="&lt;b&gt;ClienteDuplicadoError&lt;/b&gt;&#xa;-----------------------&#xa;(Exception)" style="shape=rectangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="200" width="220" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" style="endArrow=block;html=1;" parent="1" source="3" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" style="endArrow=block;html=1;" parent="1" source="4" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" style="endArrow=block;html=1;" parent="1" source="5" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="1      *" style="endArrow=open;html=1;" parent="1" source="6" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
